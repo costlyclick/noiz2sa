@@ -17,3 +17,5 @@ Custom music is supported. If anyone wants to add their own, let me know and I'l
 I've had several attempts at emulation for vertical shooters. I will probably still end up releasing them. They are just not the modern, ridiculous era of shooters that I love.
 
 Disclaimer. This is Claude Slop. I've had a couple of hundred builds that I have obsessed over, tested exclusively on real hardware. I'm not trying to give you Windows executables or sell you anything. I'm just trying to make fun things for the DS that I want to use myself. Sorry if it feels like I have too high of a volume of output. This is all that I am doing with my time lately.
+
+<img width="508" height="794" alt="image" src="https://github.com/user-attachments/assets/7fad69d0-b3a8-4afb-bc57-951719b86614" />
